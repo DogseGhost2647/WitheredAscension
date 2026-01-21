@@ -1,3 +1,7 @@
+html {
+    scroll-behavior: smooth;
+}
+
 body{
     background: #000000;
     font-family: sans-serif;
@@ -7,7 +11,7 @@ body{
 /* Navbar */
 
 .navbar img{
-    width: 80px;
+    width: 60px;
     margin: 2px 100px;
     transition: transform 0.3s ease;
 }
@@ -133,17 +137,59 @@ nav li a:hover{
     height: 100%;
     border-radius: 2px;
     transition: transform 0.3s ease;
+    cursor: pointer;
 }
 
 .galeria img:hover{
     transform: scale(1.01);
 }
 
+/* Modal Galeria de Imagenes*/
+
+.modal{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-img{
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 2px;
+}
+
+.close{
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+
+.modalText{
+    position: absolute;
+    right: 20%;
+}
+
+#memberName, #memberRole {
+    font-size: 40px;
+    color: white;
+    margin-top: 1rem;
+}
+
+
+
 /* Videos */
 
 h2{
     color: white;
     text-align: center;
+    margin-top: 60px;
 }
 
 .videos{
@@ -157,6 +203,29 @@ h2{
 
 .videos .info{
     width: 20%;
+}
+
+.youtube {
+    display: flex;
+    justify-content: center;
+    margin: 50px;
+}
+.verMas {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.btnVerMas{
+    background: #000;
+    border: 1px solid  #ffffff;
+    padding: 15px;
+    border-radius: 2px;
+}
+
+.btnVerMas:hover{
+    background: #7C3AED;
+    border: 1px solid #ffffff;
+    cursor: pointer;
 }
 
 /*  SPOTIFY BUTTON */
@@ -255,8 +324,28 @@ footer ul li a{
     margin: 7px 7px 0px 0px;
 }
 
-.contacto li img:hover{
-    background: #7C3AED;
+.copyright{
+    display: flex;
+    justify-content: center;
+    color: white;
+    margin-bottom: 0px;
+}
+
+.name{
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-size: 10px;
+    margin-top: 3px;
+    margin-bottom: 0px;
+}
+
+.phone{
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-size: 10px;
+    margin-top: 4px;
 }
 
 

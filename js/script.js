@@ -1,3 +1,5 @@
+/* Mostrar/Ocultar reseña Larga/Corta */
+
 const btn = document.getElementById('btnVerMas');
 const reseñaTexto = document.getElementById('reseña-texto');
 
@@ -22,3 +24,47 @@ btn.addEventListener('click', () => {
     }
     mostrandoLarga = !mostrandoLarga;
 });
+
+/* Modal Galeria de imagenes */ 
+
+const galeria = document.querySelectorAll('.imgGaleria');
+const modal = document.getElementById('imageModal');
+const modalImg = document.getElementById('modalImage');
+const closeBtn = document.querySelector('.close');
+const memberName = document.getElementById('memberName');
+const memberRole = document.getElementById('memberRole');
+
+galeria.forEach(img => {
+    img.addEventListener('click', () => {
+        modal.style.display = "flex";
+        modalImg.src = img.src;
+
+        memberName.textContent = img.dataset.name;
+        memberRole.textContent = img.dataset.role;
+
+        document.body.style.overflow = "hidden";
+    });
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+  const closeBtn = document.querySelector(".close");
+
+  closeBtn.addEventListener("click", () => {
+    modal.style.display = "none";
+    document.body.style.overflow = "";
+  });
+});
+
+modal.addEventListener('click', (e)=>{
+    if (e.target === modal){
+        modal.style.display = "none";
+        document.body.style.overflow = "";
+    }
+});
+
+document.addEventListener("keydown", (event) =>{
+    if(event.key === "Escape" && modal.style.display === "flex"){
+        modal.style.display = "none";
+        document.body.style.overflow = "";
+    }
+})

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Withered Ascension</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
 </head>
 <body>
     <header>
@@ -12,7 +13,7 @@
         <nav class="navbar">
 
             <a href="#inicio">
-                <img src="img/logo.jpg" alt="">
+                <img src="img/logo.jpg" alt="" id="logotipo">
             </a>
 
             <ul>
@@ -65,34 +66,43 @@
         <div class="galeria">
 
             <div class="foto">
-                <img src="img/Jinx.JPG" alt="">
+                <img src="img/Jinx.JPG" alt="Jinx" class="imgGaleria" data-name="Jinx" data-role="Guitarrista">
             </div>
             <div class="foto">
-                <img src="img/Ghost.JPG" alt="">
+                <img src="img/Ghost.JPG" alt="Ghost" class="imgGaleria" data-name="Ghost" data-role="Guitarrista">
             </div>
             <div class="foto">
-                <img src="img/Deiyan.JPG" alt="">
+                <img src="img/Deiyan.JPG" alt="Deiyan" class="imgGaleria" data-name="Deiyan" data-role="Tecladista">
             </div>
             <div class="foto">
-                <img src="img/Mike.JPG" alt="">
+                <img src="img/Mike.JPG" alt="Mike" class="imgGaleria" data-name="Mike" data-role="Baterista">
             </div>
             <div class="foto">
-                <img src="img/Krip.JPG" alt="">
+                <img src="img/Krip.JPG" alt="Krip" class="imgGaleria" data-name="Krip" data-role="Bajista">
             </div>
             <div class="foto">
-                <img src="img/Lexi.JPG" alt="">
+                <img src="img/Lexi.JPG" alt="Lexi" class="imgGaleria" data-name="Lexi" data-role="Vocalista">
             </div>
 
         </div>
 
-    </section>
+        <div class="modal" id="imageModal">
+            <span class="close">&times;</span>
+            <img class="modal-img" id="modalImage">
 
+            <div class="modalText">
+                <h3 id="memberName"></h3>
+                <p id="memberRole"></p>
+            </div>
+        </div>
+
+    </section>
+<hr>
     <section id="videos">
 
         <h2>Videos</h2>
 
         <div class="videos">
-            
             <div class="video">
                 <iframe width="560" height="315" src="https://www.youtube.com/embed/limg5QXEeU0?si=-AQHED7Fwlo1YK2s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
@@ -101,8 +111,11 @@
                 <span>2025</span>
                 <p>Rehearsal footage capturando el proceso y la energía del proyecto en su estado más crudo.</p>
             </div>
+            
         </div>
-
+        <div class="youtube">
+            <button class = "btnVerMas"><a class="verMas" href="https://www.youtube.com/@WitheredAscension">Más videos</a></button>
+        </div>
     </section>
 
 <hr>
@@ -130,13 +143,13 @@
                 <span>Instagram</span>
             </li>
             <li>
-                <a href="https://www.tiktok.com/withered.ascension">
+                <a href="https://www.youtube.com/@WitheredAscension">
                     <img src="img/yt.svg" alt="Youtube">
                 </a>
                 <span>Youtube</span>
             </li>
             <li>
-                <a href="https://youtube.com/witheredascencion">
+                <a href="https://www.tiktok.com/withered.ascension">
                     <img src="img/tk.svg" alt="Tiktok">
                 </a>
                 <span>Tiktok</span>
@@ -162,6 +175,10 @@
     </div>
 
     </div>
+
+        <h6 class="copyright">Pagina creada por: </h6>
+        <p class="name">Santiago Ramirez (Ghost)</p>
+        <p class="phone">3222925809</p>
 
 </footer>
 
